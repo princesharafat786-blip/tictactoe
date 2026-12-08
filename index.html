@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe PRO</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="game-container">
+        <div id="celebration"></div>
+<div id="celebrationText" class="celebration-text">
+    🎉 YOU WON! 🎉
+</div>
+
+        <header>
+            <div class="top-bar">
+                <span class="version">VERSION 2.0</span>
+                <button id="themeBtn" class="icon-btn">☀️</button>
+            </div>
+
+            <h1>TIC TAC TOE <span>PRO</span></h1>
+            <p class="subtitle">THE ULTIMATE TWO PLAYER GAME</p>
+        </header>
+
+        <section class="players">
+            <div class="player-card active" id="cardX">
+                <div class="player-symbol x-color">X</div>
+                <input id="nameX" value="Player X" maxlength="14">
+                <div class="score" id="scoreX">0</div>
+                <small>PLAYER 1</small>
+            </div>
+
+            <div class="vs">VS</div>
+
+            <div class="player-card" id="cardO">
+                <div class="player-symbol o-color">O</div>
+                <input id="nameO" value="Player O" maxlength="14">
+                <div class="score" id="scoreO">0</div>
+                <small>PLAYER 2</small>
+            </div>
+        </section>
+
+        <section class="match-info">
+            <span id="roundInfo">ROUND 1</span>
+            <span>FIRST TO 2 WINS</span>
+        </section>
+
+        <h2 id="status">Player X's Turn</h2>
+
+        <section class="board" id="board">
+            <button class="cell" data-index="0"></button>
+            <button class="cell" data-index="1"></button>
+            <button class="cell" data-index="2"></button>
+            <button class="cell" data-index="3"></button>
+            <button class="cell" data-index="4"></button>
+            <button class="cell" data-index="5"></button>
+            <button class="cell" data-index="6"></button>
+            <button class="cell" data-index="7"></button>
+            <button class="cell" data-index="8"></button>
+        </section>
+
+        <div class="message" id="message"></div>
+
+        <button id="nextBtn" class="primary-btn">NEW ROUND</button>
+        <button id="resetBtn" class="secondary-btn">RESET MATCH</button>
+
+        <footer>
+            <p>MADE WITH ❤️ BY SHARAFAT</p>
+            <small>TIC TAC TOE PRO © 2026</small>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
