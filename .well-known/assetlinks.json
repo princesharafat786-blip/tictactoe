@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.princesharafat786_blip.twa",
+        "sha256_cert_fingerprints": ["90:E2:9D:7C:74:9F:6F:BD:B5:3F:EF:42:BD:99:93:6B:33:2E:53:CF:99:48:F9:39:B4:66:C3:7B:36:9F:47:2E"]
+      }
+    }]
