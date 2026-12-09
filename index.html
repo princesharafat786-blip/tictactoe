@@ -6,6 +6,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tic Tac Toe PRO</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="./manifest.json">
+<meta name="theme-color" content="#080d20">
 </head>
 <body>
 
@@ -75,6 +77,15 @@
     </main>
 
     <script src="script.js"></script>
+    <script>
+if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./service-worker.js")
+            .then(() => console.log("PWA Ready!"))
+            .catch(error => console.log("PWA Error:", error));
+    });
+}
+</script>
 </body>
 </html>
 
