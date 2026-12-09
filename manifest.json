@@ -1,5 +1,6 @@
 
 {
+  "id": "./",
   "name": "Tic Tac Toe PRO",
   "short_name": "TicTacToe",
   "description": "A fun two player Tic Tac Toe game",
